@@ -1,0 +1,27 @@
+.container {
+  margin: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.countryCard {
+  width: 200px;
+  height: 180px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.countryFlag img {
+  padding-bottom: 20px;
+  width: 100px;
+  height: 100px;
+}
+.countryName {
+  font-size: 16px;
+  font-weight: bold;
+}
